@@ -1,6 +1,23 @@
 @Pharmacy.API_HostAddress = http://localhost:5062
 
-GET {{Pharmacy.API_HostAddress}}/weatherforecast/
+GET {{Pharmacy.API_HostAddress}}/api/medicines
 Accept: application/json
 
 ###
+
+GET {{Pharmacy.API_HostAddress}}/api/sales
+Accept: application/json
+
+###
+
+POST {{Pharmacy.API_HostAddress}}/api/medicines
+Content-Type: application/json
+
+{
+  "fullName": "Example Medicine",
+  "notes": "Store below 25 C",
+  "expiryDate": "2027-12-31",
+  "quantity": 20,
+  "price": 12.5,
+  "brand": "ABC"
+}
